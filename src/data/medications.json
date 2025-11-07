@@ -1,0 +1,39 @@
+[
+  {
+    "name": "Acetaminophen (Tylenol)",
+    "genericName": "Acetaminophen",
+    "brandNames": ["Tylenol", "Paracetamol"],
+    "category": "Pain Reliever / Fever Reducer",
+    "pregnancyCategory": "PREFERRED",
+    "pregnancySafety": "Healthcare providers consider acetaminophen the pain reliever of choice during pregnancy.",
+    "usage": "Treats fever and mild-to-moderate pain. Available in liquids, tablets, capsules, and suppositories.",
+    "birthDefectsRisk": "At recommended dosages, acetaminophen has not been shown to increase the 3-5% background risk of birth defects.",
+    "warnings": [
+      "Use only as needed at the lowest effective dose",
+      "Overdose can cause liver damage, kidney damage, and anemia",
+      "Some studies suggest daily use in late pregnancy may slightly increase childhood asthma risk",
+      "Limited evidence suggests possible links to mild developmental delay with prolonged use (28+ days)"
+    ],
+    "breastfeeding": "SAFE - Appears in low breast milk levels. Negative effects in exposed infants are rare.",
+    "source": "https://mothertobaby.org/fact-sheets/acetaminophen-paracetamol/"
+  },
+  {
+    "name": "Ibuprofen (Advil, Motrin)",
+    "genericName": "Ibuprofen",
+    "brandNames": ["Advil", "Motrin", "Nuprin"],
+    "category": "NSAID (Pain Reliever / Anti-inflammatory)",
+    "pregnancyCategory": "AVOID_AFTER_20_WEEKS",
+    "pregnancySafety": "FDA recommends avoiding NSAIDs after week 20 of pregnancy unless specifically recommended by a healthcare provider.",
+    "usage": "Non-steroidal anti-inflammatory drug (NSAID) used to treat pain and fever.",
+    "birthDefectsRisk": "Studies show mixed results. A few studies suggested first trimester use might slightly increase gastroschisis risk and small increased chance of heart defects, though data is limited.",
+    "warnings": [
+      "May increase miscarriage risk, particularly around conception",
+      "After week 20: can reduce amniotic fluid",
+      "May prematurely close the ductus arteriosus, causing fetal lung hypertension",
+      "Possible associations with preterm delivery and low birth weight",
+      "Might contribute to unruptured follicle syndrome affecting fertility"
+    ],
+    "breastfeeding": "SAFE - Passes into breast milk in small amounts, less than direct infant doses. Side effects not expected.",
+    "source": "https://mothertobaby.org/fact-sheets/ibuprofen/"
+  }
+]
