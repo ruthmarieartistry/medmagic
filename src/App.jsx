@@ -54,13 +54,7 @@ function App() {
 
           {/* Sidebar */}
           <aside className="md:col-span-3 space-y-4 md:space-y-6 lg:space-y-8">
-            <div className="hidden md:block">
-              <div className="bg-white rounded-xl p-3 border border-gray-200 text-center">
-                <p className="text-xs font-semibold text-gray-400 tracking-widest mb-2">CREATED FOR</p>
-                <img src="/alcea-logo.png" alt="ALCEA Logo" className="w-full h-auto mb-2" />
-                <p className="text-xs font-medium text-gray-500">© RME 2025</p>
-              </div>
-            </div>
+            {/* Sidebar content removed */}
           </aside>
 
           {/* Main - wrapped in white container */}
@@ -68,8 +62,7 @@ function App() {
             <div className="bg-white rounded-xl shadow-sm border border-gray-200 p-6 sm:p-8 md:p-10 lg:p-12">
             <div className="mb-4 md:mb-6">
               <img src="/medimagiclogo1.png" alt="MedMAGIC" className="h-16 sm:h-20 md:h-24 lg:h-28 w-auto mb-3 sm:mb-4" />
-              <p className="text-xs text-gray-500 border-b border-gray-300 pb-3 mb-4 md:hidden">Made for Alcea Surrogacy, © RME 2025</p>
-              <p className="text-base sm:text-lg text-gray-600 hidden md:block">
+              <p className="text-base sm:text-lg text-gray-600">
                 Search comprehensive pregnancy safety information for hundreds of medications.
               </p>
             </div>
